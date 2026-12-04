@@ -320,7 +320,7 @@ function download_sut() {
     local_dir_var="${return_var}"_LOCAL
     local_dir="${!local_dir_var}"
     if [[ -n "${local_dir}" ]]; then
-        cp -r "${local_dir}" "${sut_dir}"
+        cp -R "${local_dir}" "${sut_dir}"
         return
     fi
 }
@@ -540,7 +540,7 @@ function setup_sut() {
     if [[ ${opt_no_patch} -eq 0 ]]; then
         if [[ ! ${opt_create_patch} -eq 0 ]]; then
             sut_orig_dir=${sut_dir}"_orig"
-            cp -r "${sut_dir}" "${sut_orig_dir}"
+            cp -R "${sut_dir}" "${sut_orig_dir}"
         fi
 
         # apply the patch if a patch for the SUT has been developed
