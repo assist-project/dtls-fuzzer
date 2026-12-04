@@ -3,6 +3,9 @@ on: [push, pull_request]
 jobs:
   codespell:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write 
     steps:
     - uses: actions/checkout@v7
     - uses: codespell-project/actions-codespell@master
