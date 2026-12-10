@@ -12,7 +12,7 @@
         <!-- Alphabetically sorted -->
         <commons.lang3.version>3.22.0</commons.lang3.version>
         <error-prone.version>2.53.0</error-prone.version>
-        <jakarta-xml.version>4.0.5</jakarta-xml.version>
+        <jakarta-xml.version>4.0.6</jakarta-xml.version>
         <jcommander.version>1.82</jcommander.version>
         <log4j.version>2.26.1</log4j.version>
         <modifiable-variable.version>4.2.2</modifiable-variable.version>
